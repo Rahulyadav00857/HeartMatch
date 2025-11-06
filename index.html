@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download HeartMatch App</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ff5c8d, #7b61ff);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .card {
+      position: relative;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+      padding: 14px;
+      max-width: 460px;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .hero-image {
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+      position: relative;
+      max-height: 420px;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+      filter: saturate(1.02) contrast(1.02);
+    }
+
+    .status {
+      position: absolute;
+      left: 12px;
+      top: 12px;
+      background: rgba(0,0,0,0.45);
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      border: 1px solid rgba(255,255,255,0.06);
+      backdrop-filter: blur(6px);
+    }
+
+    .status .dot {
+      width:10px;height:10px;border-radius:50%;background:#3be04a;box-shadow:0 0 8px rgba(59,224,74,0.7);
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0%{transform:scale(1);opacity:1}
+      50%{transform:scale(1.25);opacity:0.8}
+      100%{transform:scale(1);opacity:1}
+    }
+
+    .offer-pill {
+      position:absolute;right:12px;top:12px;background:linear-gradient(90deg,#ffd17a,#ff7ab6);color:#331b00;padding:8px 12px;border-radius:12px;font-weight:700;border:1px solid rgba(255,255,255,0.12);box-shadow:0 8px 20px rgba(255,123,160,0.14);
+    }
+
+    h1 {
+      font-size: 1.7em;
+      margin: 16px 0 8px;
+      color: #fff;
+    }
+
+    p {
+      font-size: 1.02em;
+      margin-bottom: 18px;
+      opacity: 0.95;
+      color: rgba(255,255,255,0.95);
+    }
+
+    .download-btn, .telegram-btn {
+      background: linear-gradient(90deg, #ff4b5c, #ff7eb3);
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      font-size: 1.05em;
+      font-weight: 700;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: transform 0.18s, box-shadow 0.25s;
+      text-decoration: none;
+      display: inline-flex;
+      align-items:center;
+      gap:10px;
+      margin: 8px 0;
+    }
+
+    .telegram-btn {
+      background: linear-gradient(90deg, #0088cc, #00c6ff);
+    }
+
+    .download-btn:hover, .telegram-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.28);
+    }
+
+    footer {
+      margin-top: 18px;
+      font-size: 0.9em;
+      opacity: 0.85;
+    }
+
+    @media (max-width: 480px) {
+      .card { padding: 12px; }
+      h1 { font-size: 1.4em; }
+      p { font-size: 0.95em; }
+      .offer-pill{top:10px;right:10px;padding:7px 10px}
+    }
+  </style>
+</head>
+<body>
+  <div class="card" role="main">
+    <div class="hero-image">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYy3iD4sHQWf52ipQ9IPNps6YeC1V79Dm-uLY7wicNYsUSzqWyCnA3usq6a3Pyh6t5r-F6mA31AQM7ddPtnogi2LzAOb9oXwlFeGitZVooakqNMYVVEekBLT6Po1qRkQmRYUxr21zUKNBX/s640/Hot-indian-girls-images-01.jpg" alt="Profile preview">
+      <div class="status" aria-hidden="true">
+        <span class="dot"></span>
+        <span>Online</span>
+      </div>
+      <div class="offer-pill" aria-hidden="true">Video Call 1</div>
+    </div>
+
+    <h1>SexChat Dating App</h1>
+    <p>Meet amazing people nearby  Quick video calls available for just 1 — limited-time offer!</p>
+
+    <!-- Updated APK name -->
+    <a href="/HeartMatch.apk" class="download-btn" download="HeartMatch.apk" aria-label="Download HeartMatch APK"> Download APP</a>
+
+    <!-- Updated Telegram link -->
+    <a href="https://t.me/+Jp52o3WOG142NjA1" class="telegram-btn" target="_blank" rel="noopener"> Join Telegram Channel</a>
+  </div>
+
+  <footer>© 2025 Sex Chat — All rights reserved</footer>
+
+  <script>
+    const dot = document.querySelector('.status .dot');
+    setInterval(()=>{
+      dot.style.transform = 'scale(1.35)';
+      setTimeout(()=>dot.style.transform='scale(1)',400)
+    },3000);
+  </script>
+</body>
+</html>
